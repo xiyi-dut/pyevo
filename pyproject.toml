@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyevo"
+version = "1.0.0"
+description = "Python 开源项目代码演化度量与代码异味分析工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "开源软件基础课程大作业小组" }]
+dependencies = ["libcst>=1.0", "GitPython>=3.1", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+pyevo = "pyevo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pyevo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
