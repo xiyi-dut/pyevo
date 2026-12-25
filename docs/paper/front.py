@@ -76,7 +76,11 @@ def build(doc, members) -> None:
     )
 
     H.blank_line(doc, 2)
-    for label, value in (("指导教师", "（请填写）"), ("完成日期", "2026 年 12 月 25 日")):
+    for label, value in (
+        ("完成方式", "个人独立完成（1 人）"),
+        ("指导教师", "（请填写）"),
+        ("完成日期", "2026 年 12 月 25 日"),
+    ):
         paragraph = doc.add_paragraph()
         paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
         paragraph.paragraph_format.first_line_indent = Pt(0)
