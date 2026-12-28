@@ -13,7 +13,6 @@ venv/
 
 # 实验中间产物
 .work/
-reports/**/*.json
 
 # 编辑器
 .vscode/

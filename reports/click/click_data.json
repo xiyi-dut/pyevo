@@ -1,0 +1,808 @@
+{
+  "repo": "../.work/repos/click",
+  "url": "https://github.com/pallets/click.git",
+  "first_commit": "2014-04-24",
+  "last_commit": "2026-12-24",
+  "total_commits": 3441,
+  "total_tags": 29,
+  "strategy": "time",
+  "generated_at": "2026-12-25 17:38:17",
+  "versions": [
+    {
+      "version": "2015-04",
+      "commit": "aa9a713a1b4e07b90046c3a110cacdb697082e78",
+      "date": "2015-04-08",
+      "files": 37,
+      "loc": 6906,
+      "sloc": 5381,
+      "comments": 366,
+      "docstring_lines": 38,
+      "classes": 53,
+      "functions": 455,
+      "avg_complexity": 2.976,
+      "max_complexity": 27,
+      "avg_function_length": 11.484,
+      "long_function_ratio": 0.022,
+      "deep_nesting_ratio": 0.0022,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3846,
+      "comment_ratio": 0.0698,
+      "smell_total": 43,
+      "smell_density": 7.991,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 19,
+        "PE005": 1,
+        "PE007": 10,
+        "PE008": 11,
+        "PE009": 1
+      }
+    },
+    {
+      "version": "2016-04",
+      "commit": "3c0b98514e5595834fb48c91892ea30faa73de25",
+      "date": "2016-04-04",
+      "files": 40,
+      "loc": 7755,
+      "sloc": 6025,
+      "comments": 418,
+      "docstring_lines": 38,
+      "classes": 60,
+      "functions": 501,
+      "avg_complexity": 3.036,
+      "max_complexity": 27,
+      "avg_function_length": 11.629,
+      "long_function_ratio": 0.024,
+      "deep_nesting_ratio": 0.002,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3653,
+      "comment_ratio": 0.0704,
+      "smell_total": 50,
+      "smell_density": 8.299,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 22,
+        "PE005": 1,
+        "PE007": 12,
+        "PE008": 13,
+        "PE009": 1
+      }
+    },
+    {
+      "version": "2017-03",
+      "commit": "4fd8955adb373e56c25dec6a95dffc991afd247d",
+      "date": "2017-03-26",
+      "files": 42,
+      "loc": 7897,
+      "sloc": 6145,
+      "comments": 425,
+      "docstring_lines": 38,
+      "classes": 60,
+      "functions": 509,
+      "avg_complexity": 3.063,
+      "max_complexity": 27,
+      "avg_function_length": 11.609,
+      "long_function_ratio": 0.0236,
+      "deep_nesting_ratio": 0.0039,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3615,
+      "comment_ratio": 0.0701,
+      "smell_total": 55,
+      "smell_density": 8.95,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 23,
+        "PE004": 1,
+        "PE005": 1,
+        "PE007": 12,
+        "PE008": 15,
+        "PE009": 2
+      }
+    },
+    {
+      "version": "2018-02",
+      "commit": "55682f6f5348f5220a557f89c3a796321a52aebf",
+      "date": "2018-02-09",
+      "files": 42,
+      "loc": 8031,
+      "sloc": 6246,
+      "comments": 434,
+      "docstring_lines": 38,
+      "classes": 60,
+      "functions": 514,
+      "avg_complexity": 3.105,
+      "max_complexity": 27,
+      "avg_function_length": 11.716,
+      "long_function_ratio": 0.0233,
+      "deep_nesting_ratio": 0.0019,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3716,
+      "comment_ratio": 0.0703,
+      "smell_total": 52,
+      "smell_density": 8.325,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 22,
+        "PE005": 1,
+        "PE007": 12,
+        "PE008": 15,
+        "PE009": 1
+      }
+    },
+    {
+      "version": "2019-02",
+      "commit": "c6042bf2607c5be22b1efef2e42a94ffd281434c",
+      "date": "2019-02-24",
+      "files": 42,
+      "loc": 8598,
+      "sloc": 6658,
+      "comments": 507,
+      "docstring_lines": 36,
+      "classes": 64,
+      "functions": 542,
+      "avg_complexity": 3.133,
+      "max_complexity": 27,
+      "avg_function_length": 11.768,
+      "long_function_ratio": 0.0221,
+      "deep_nesting_ratio": 0.0037,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3635,
+      "comment_ratio": 0.0754,
+      "smell_total": 58,
+      "smell_density": 8.711,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 25,
+        "PE005": 1,
+        "PE007": 12,
+        "PE008": 15,
+        "PE009": 2,
+        "PE010": 1,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2020-02",
+      "commit": "35929957d81ab18a7bc0d75e850449f3f1068107",
+      "date": "2020-02-27",
+      "files": 42,
+      "loc": 8809,
+      "sloc": 6823,
+      "comments": 508,
+      "docstring_lines": 27,
+      "classes": 64,
+      "functions": 556,
+      "avg_complexity": 3.115,
+      "max_complexity": 27,
+      "avg_function_length": 11.761,
+      "long_function_ratio": 0.0234,
+      "deep_nesting_ratio": 0.0036,
+      "annotation_coverage": 0.0,
+      "return_annotation_coverage": 0.0,
+      "docstring_coverage": 0.3633,
+      "comment_ratio": 0.0727,
+      "smell_total": 62,
+      "smell_density": 9.087,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE001": 1,
+        "PE002": 25,
+        "PE005": 1,
+        "PE007": 13,
+        "PE008": 16,
+        "PE009": 2,
+        "PE010": 2,
+        "PE011": 2
+      }
+    },
+    {
+      "version": "2021-02",
+      "commit": "890e984174ffd16ac5510ec7fe21263f5ca7c65f",
+      "date": "2021-02-15",
+      "files": 42,
+      "loc": 10088,
+      "sloc": 7724,
+      "comments": 503,
+      "docstring_lines": 27,
+      "classes": 73,
+      "functions": 578,
+      "avg_complexity": 3.021,
+      "max_complexity": 31,
+      "avg_function_length": 13.194,
+      "long_function_ratio": 0.0311,
+      "deep_nesting_ratio": 0.0017,
+      "annotation_coverage": 0.0051,
+      "return_annotation_coverage": 0.0069,
+      "docstring_coverage": 0.3997,
+      "comment_ratio": 0.0642,
+      "smell_total": 50,
+      "smell_density": 6.473,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 15,
+        "PE005": 1,
+        "PE007": 18,
+        "PE008": 13,
+        "PE009": 1,
+        "PE011": 2
+      }
+    },
+    {
+      "version": "2022-01",
+      "commit": "1c588834cfd1083ddaf55c7d97bd440eabd94b6f",
+      "date": "2022-01-16",
+      "files": 42,
+      "loc": 11157,
+      "sloc": 8537,
+      "comments": 521,
+      "docstring_lines": 27,
+      "classes": 72,
+      "functions": 588,
+      "avg_complexity": 3.049,
+      "max_complexity": 33,
+      "avg_function_length": 14.716,
+      "long_function_ratio": 0.0306,
+      "deep_nesting_ratio": 0.0034,
+      "annotation_coverage": 0.8343,
+      "return_annotation_coverage": 0.8078,
+      "docstring_coverage": 0.3929,
+      "comment_ratio": 0.0603,
+      "smell_total": 54,
+      "smell_density": 6.325,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 15,
+        "PE005": 1,
+        "PE007": 18,
+        "PE008": 17,
+        "PE009": 2,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2023-01",
+      "commit": "7586834cab38c5592d9d6de3ee0ebe75d4353bfb",
+      "date": "2023-01-20",
+      "files": 40,
+      "loc": 11226,
+      "sloc": 8565,
+      "comments": 538,
+      "docstring_lines": 27,
+      "classes": 72,
+      "functions": 596,
+      "avg_complexity": 3.05,
+      "max_complexity": 38,
+      "avg_function_length": 14.517,
+      "long_function_ratio": 0.0302,
+      "deep_nesting_ratio": 0.0034,
+      "annotation_coverage": 0.8598,
+      "return_annotation_coverage": 0.8272,
+      "docstring_coverage": 0.3826,
+      "comment_ratio": 0.0619,
+      "smell_total": 54,
+      "smell_density": 6.305,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 16,
+        "PE005": 1,
+        "PE007": 18,
+        "PE008": 16,
+        "PE009": 2,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2023-12",
+      "commit": "cab9483a30379f9b8e3ddb72d5a4e88f88d517b6",
+      "date": "2023-12-29",
+      "files": 30,
+      "loc": 11267,
+      "sloc": 8562,
+      "comments": 533,
+      "docstring_lines": 27,
+      "classes": 73,
+      "functions": 593,
+      "avg_complexity": 3.081,
+      "max_complexity": 38,
+      "avg_function_length": 14.825,
+      "long_function_ratio": 0.032,
+      "deep_nesting_ratio": 0.0034,
+      "annotation_coverage": 0.8664,
+      "return_annotation_coverage": 0.828,
+      "docstring_coverage": 0.3777,
+      "comment_ratio": 0.0614,
+      "smell_total": 56,
+      "smell_density": 6.541,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 16,
+        "PE005": 1,
+        "PE007": 19,
+        "PE008": 17,
+        "PE009": 2,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2025-01",
+      "commit": "e2f2d84ef0bbcec4f024ea8ea21f3994eddde5f7",
+      "date": "2025-01-06",
+      "files": 30,
+      "loc": 11653,
+      "sloc": 8870,
+      "comments": 539,
+      "docstring_lines": 27,
+      "classes": 78,
+      "functions": 610,
+      "avg_complexity": 3.087,
+      "max_complexity": 40,
+      "avg_function_length": 14.821,
+      "long_function_ratio": 0.0328,
+      "deep_nesting_ratio": 0.0033,
+      "annotation_coverage": 0.8804,
+      "return_annotation_coverage": 0.8492,
+      "docstring_coverage": 0.3705,
+      "comment_ratio": 0.06,
+      "smell_total": 59,
+      "smell_density": 6.652,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 17,
+        "PE005": 1,
+        "PE007": 20,
+        "PE008": 18,
+        "PE009": 2,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2025-12",
+      "commit": "cdab890e57a30a9f437b88ce9652f7bfce980c1f",
+      "date": "2025-12-30",
+      "files": 31,
+      "loc": 12215,
+      "sloc": 9199,
+      "comments": 690,
+      "docstring_lines": 27,
+      "classes": 78,
+      "functions": 612,
+      "avg_complexity": 3.141,
+      "max_complexity": 47,
+      "avg_function_length": 15.575,
+      "long_function_ratio": 0.0408,
+      "deep_nesting_ratio": 0.0016,
+      "annotation_coverage": 0.881,
+      "return_annotation_coverage": 0.8497,
+      "docstring_coverage": 0.3971,
+      "comment_ratio": 0.0723,
+      "smell_total": 64,
+      "smell_density": 6.957,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 18,
+        "PE005": 1,
+        "PE007": 25,
+        "PE008": 18,
+        "PE009": 1,
+        "PE011": 1
+      }
+    },
+    {
+      "version": "2026-12",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "date": "2026-12-09",
+      "files": 31,
+      "loc": 13586,
+      "sloc": 10225,
+      "comments": 779,
+      "docstring_lines": 9,
+      "classes": 85,
+      "functions": 647,
+      "avg_complexity": 3.172,
+      "max_complexity": 37,
+      "avg_function_length": 16.099,
+      "long_function_ratio": 0.0464,
+      "deep_nesting_ratio": 0.0046,
+      "annotation_coverage": 0.8874,
+      "return_annotation_coverage": 0.8671,
+      "docstring_coverage": 0.4281,
+      "comment_ratio": 0.0716,
+      "smell_total": 71,
+      "smell_density": 6.944,
+      "parse_failed": 0,
+      "smell_by_rule": {
+        "PE002": 15,
+        "PE005": 1,
+        "PE007": 30,
+        "PE008": 22,
+        "PE009": 3
+      }
+    }
+  ],
+  "changes": [
+    {
+      "version": "2016-04",
+      "date": "2016-04-04",
+      "commits": 209,
+      "insertions": 2849,
+      "deletions": 1224,
+      "files_changed": 31,
+      "authors": 35
+    },
+    {
+      "version": "2017-03",
+      "date": "2017-03-26",
+      "commits": 78,
+      "insertions": 517,
+      "deletions": 120,
+      "files_changed": 20,
+      "authors": 27
+    },
+    {
+      "version": "2018-02",
+      "date": "2018-02-09",
+      "commits": 74,
+      "insertions": 858,
+      "deletions": 268,
+      "files_changed": 20,
+      "authors": 20
+    },
+    {
+      "version": "2019-02",
+      "date": "2019-02-24",
+      "commits": 268,
+      "insertions": 5275,
+      "deletions": 3918,
+      "files_changed": 34,
+      "authors": 73
+    },
+    {
+      "version": "2020-02",
+      "date": "2020-02-27",
+      "commits": 183,
+      "insertions": 2501,
+      "deletions": 1312,
+      "files_changed": 32,
+      "authors": 60
+    },
+    {
+      "version": "2021-02",
+      "date": "2021-02-15",
+      "commits": 300,
+      "insertions": 10862,
+      "deletions": 8055,
+      "files_changed": 87,
+      "authors": 54
+    },
+    {
+      "version": "2022-01",
+      "date": "2022-01-16",
+      "commits": 338,
+      "insertions": 4683,
+      "deletions": 2895,
+      "files_changed": 41,
+      "authors": 51
+    },
+    {
+      "version": "2023-01",
+      "date": "2023-01-20",
+      "commits": 152,
+      "insertions": 1417,
+      "deletions": 1032,
+      "files_changed": 25,
+      "authors": 26
+    },
+    {
+      "version": "2023-12",
+      "date": "2023-12-29",
+      "commits": 202,
+      "insertions": 4030,
+      "deletions": 3262,
+      "files_changed": 50,
+      "authors": 38
+    },
+    {
+      "version": "2025-01",
+      "date": "2025-01-06",
+      "commits": 152,
+      "insertions": 3390,
+      "deletions": 1897,
+      "files_changed": 35,
+      "authors": 40
+    },
+    {
+      "version": "2025-12",
+      "date": "2025-12-30",
+      "commits": 398,
+      "insertions": 11636,
+      "deletions": 7382,
+      "files_changed": 35,
+      "authors": 43
+    },
+    {
+      "version": "2026-12",
+      "date": "2026-12-09",
+      "commits": 456,
+      "insertions": 23414,
+      "deletions": 12619,
+      "files_changed": 98,
+      "authors": 42
+    }
+  ],
+  "coupling": [
+    {
+      "left": "src/click/core.py",
+      "right": "tests/test_options.py",
+      "co_changes": 77,
+      "left_changes": 252,
+      "right_changes": 139,
+      "confidence": 0.3056
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/types.py",
+      "co_changes": 37,
+      "left_changes": 252,
+      "right_changes": 80,
+      "confidence": 0.1468
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "tests/test_arguments.py",
+      "co_changes": 28,
+      "left_changes": 252,
+      "right_changes": 65,
+      "confidence": 0.1111
+    },
+    {
+      "left": "src/click/testing.py",
+      "right": "tests/test_testing.py",
+      "co_changes": 27,
+      "left_changes": 48,
+      "right_changes": 47,
+      "confidence": 0.5625
+    },
+    {
+      "left": "tests/test_arguments.py",
+      "right": "tests/test_options.py",
+      "co_changes": 27,
+      "left_changes": 65,
+      "right_changes": 139,
+      "confidence": 0.1942
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/decorators.py",
+      "co_changes": 26,
+      "left_changes": 252,
+      "right_changes": 54,
+      "confidence": 0.1032
+    },
+    {
+      "left": "click/core.py",
+      "right": "tests/test_options.py",
+      "co_changes": 25,
+      "left_changes": 174,
+      "right_changes": 139,
+      "confidence": 0.1437
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/utils.py",
+      "co_changes": 25,
+      "left_changes": 252,
+      "right_changes": 55,
+      "confidence": 0.0992
+    },
+    {
+      "left": "src/click/_termui_impl.py",
+      "right": "src/click/termui.py",
+      "co_changes": 24,
+      "left_changes": 67,
+      "right_changes": 72,
+      "confidence": 0.3333
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/shell_completion.py",
+      "co_changes": 24,
+      "left_changes": 252,
+      "right_changes": 56,
+      "confidence": 0.0952
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/termui.py",
+      "co_changes": 24,
+      "left_changes": 252,
+      "right_changes": 72,
+      "confidence": 0.0952
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "tests/test_commands.py",
+      "co_changes": 24,
+      "left_changes": 252,
+      "right_changes": 45,
+      "confidence": 0.0952
+    },
+    {
+      "left": "src/click/_termui_impl.py",
+      "right": "tests/test_termui.py",
+      "co_changes": 23,
+      "left_changes": 67,
+      "right_changes": 69,
+      "confidence": 0.3333
+    },
+    {
+      "left": "src/click/termui.py",
+      "right": "tests/test_termui.py",
+      "co_changes": 23,
+      "left_changes": 72,
+      "right_changes": 69,
+      "confidence": 0.3194
+    },
+    {
+      "left": "src/click/core.py",
+      "right": "src/click/parser.py",
+      "co_changes": 22,
+      "left_changes": 252,
+      "right_changes": 29,
+      "confidence": 0.0873
+    }
+  ],
+  "churn": [
+    {
+      "path": "src/click/core.py",
+      "changes": 256,
+      "insertions": 7011,
+      "deletions": 4628
+    },
+    {
+      "path": "click/core.py",
+      "changes": 175,
+      "insertions": 2236,
+      "deletions": 1059
+    },
+    {
+      "path": "tests/test_options.py",
+      "changes": 144,
+      "insertions": 5557,
+      "deletions": 1329
+    },
+    {
+      "path": "click/__init__.py",
+      "changes": 93,
+      "insertions": 236,
+      "deletions": 145
+    },
+    {
+      "path": "src/click/types.py",
+      "changes": 84,
+      "insertions": 1902,
+      "deletions": 1172
+    },
+    {
+      "path": "tests/test_utils.py",
+      "changes": 82,
+      "insertions": 1308,
+      "deletions": 1290
+    },
+    {
+      "path": "click/_compat.py",
+      "changes": 79,
+      "insertions": 1273,
+      "deletions": 450
+    },
+    {
+      "path": "src/click/termui.py",
+      "changes": 76,
+      "insertions": 957,
+      "deletions": 568
+    },
+    {
+      "path": "tests/test_termui.py",
+      "changes": 73,
+      "insertions": 2601,
+      "deletions": 550
+    },
+    {
+      "path": "src/click/_termui_impl.py",
+      "changes": 71,
+      "insertions": 1205,
+      "deletions": 840
+    },
+    {
+      "path": "tests/test_arguments.py",
+      "changes": 70,
+      "insertions": 2129,
+      "deletions": 752
+    },
+    {
+      "path": "click/_termui_impl.py",
+      "changes": 64,
+      "insertions": 1016,
+      "deletions": 351
+    },
+    {
+      "path": "tests/test_basic.py",
+      "changes": 64,
+      "insertions": 1796,
+      "deletions": 650
+    },
+    {
+      "path": "src/click/utils.py",
+      "changes": 59,
+      "insertions": 681,
+      "deletions": 502
+    },
+    {
+      "path": "src/click/decorators.py",
+      "changes": 57,
+      "insertions": 904,
+      "deletions": 602
+    }
+  ],
+  "authors": [
+    {
+      "name": "David Lord",
+      "commits": 878,
+      "lines": 37687
+    },
+    {
+      "name": "Armin Ronacher",
+      "commits": 593,
+      "lines": 25853
+    },
+    {
+      "name": "Rowlando13",
+      "commits": 293,
+      "lines": 1170
+    },
+    {
+      "name": "Kevin Deldycke",
+      "commits": 212,
+      "lines": 22128
+    },
+    {
+      "name": "Markus Unterwaditzer",
+      "commits": 151,
+      "lines": 706
+    },
+    {
+      "name": "dependabot-preview[bot]",
+      "commits": 106,
+      "lines": 504
+    },
+    {
+      "name": "Edward G",
+      "commits": 78,
+      "lines": 12038
+    },
+    {
+      "name": "dependabot[bot]",
+      "commits": 60,
+      "lines": 359
+    },
+    {
+      "name": "denuoweb",
+      "commits": 45,
+      "lines": 2890
+    },
+    {
+      "name": "Nicholas Wiles",
+      "commits": 34,
+      "lines": 1125
+    }
+  ]
+}

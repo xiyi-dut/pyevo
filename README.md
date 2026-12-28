@@ -34,10 +34,10 @@ python -m pyevo rules
 python -m pyevo scan pyevo/rules.py
 
 # 扫描一个目录，输出 JSON
-python -m pyevo scan src --json
+python -m pyevo scan pyevo --json
 
-# 分析一个本地 Git 仓库的历史（按时间等距采样 14 个快照）
-python -m pyevo history /path/to/repo --max-versions 14 --strategy time --out reports
+# 分析一个本地 Git 仓库的历史（按时间等距采样 13 个快照）
+python -m pyevo history /path/to/repo --max-versions 13 --strategy time --out reports
 
 # 按发布标签采样
 python -m pyevo history /path/to/repo --max-versions 12 --strategy tags --out reports
@@ -116,7 +116,7 @@ python -m pytest -q
 python scripts/run_experiment.py
 ```
 
-脚本会克隆 `psf/requests` 与 `pallets/click` 到 `.work/repos`，按时间等距采样 14 个
+脚本会克隆 `psf/requests` 与 `pallets/click` 到 `.work/repos`，按时间等距采样 13 个
 快照完成分析，并把结果写入 `reports/`。
 
 ## 9 许可
