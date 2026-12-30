@@ -4,7 +4,7 @@
 
 - 仓库地址：https://github.com/xiyi-dut/pyevo
 - 默认分支：`main`
-- 提交作者：xiyi <3059693042@qq.com>
+- 提交作者：xiyi-dut <3059693042@qq.com>
 
 ## 目录与产物
 

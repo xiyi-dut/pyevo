@@ -9,7 +9,7 @@ description = "Python 开源项目代码演化度量与代码异味分析工具"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "xiyi", email = "3059693042@qq.com" }]
+authors = [{ name = "xiyi-dut", email = "3059693042@qq.com" }]
 dependencies = ["libcst>=1.0", "GitPython>=3.1", "matplotlib>=3.7"]
 
 [project.optional-dependencies]
